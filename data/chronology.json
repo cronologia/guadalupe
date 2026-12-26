@@ -153,6 +153,7 @@
   ],
   "events": [
     {
+      "id": "fall-of-tenochtitlan",
       "year": 1521,
       "date": "1521-08-13",
       "dateVerified": true,
@@ -164,6 +165,7 @@
       ]
     },
     {
+      "id": "first-twelve-franciscans-land-in-new-spain",
       "year": 1524,
       "date": "1524-05-13",
       "dateVerified": true,
@@ -175,6 +177,7 @@
       ]
     },
     {
+      "id": "zumarraga-arrives-as-bishop-elect-of-mexico",
       "year": 1528,
       "date": "1528-12",
       "dateVerified": false,
@@ -187,6 +190,7 @@
       ]
     },
     {
+      "id": "first-reported-apparition-to-juan-diego",
       "year": 1531,
       "date": "1531-12-09",
       "dateVerified": false,
@@ -202,6 +206,7 @@
       ]
     },
     {
+      "id": "reported-final-apparition-and-the-image",
       "year": 1531,
       "date": "1531-12-12",
       "dateVerified": false,
@@ -216,6 +221,7 @@
       ]
     },
     {
+      "id": "reported-death-of-juan-diego",
       "year": 1548,
       "date": "1548-05-30",
       "dateVerified": false,
@@ -231,6 +237,7 @@
       ]
     },
     {
+      "id": "bustamantes-sermon-against-the-tepeyac-cult",
       "year": 1556,
       "date": "1556-09-08",
       "dateVerified": true,
@@ -246,6 +253,7 @@
       ]
     },
     {
+      "id": "bernal-diaz-del-castillo-reports-miracles",
       "year": 1568,
       "date": "1568",
       "dateVerified": false,
@@ -259,6 +267,7 @@
       ]
     },
     {
+      "id": "new-shrine-at-tepeyac-is-completed",
       "year": 1622,
       "date": "1622",
       "dateVerified": true,
@@ -273,6 +282,7 @@
       "dateNote": "1622 is the year of completion. The Catholic Encyclopedia says only that 'in 1622 a rich shrine was erected'; Martínez Baracs dates the dedication to 1609 and the completion to 1622."
     },
     {
+      "id": "miguel-sanchez-publishes-imagen-de-la-virgen",
       "year": 1648,
       "date": "1648",
       "dateVerified": true,
@@ -286,6 +296,7 @@
       ]
     },
     {
+      "id": "laso-de-la-vega-publishes-huei-tlamahuicoltica",
       "year": 1649,
       "date": "1649",
       "dateVerified": true,
@@ -299,6 +310,7 @@
       ]
     },
     {
+      "id": "informaciones-juridicas-de-1666",
       "year": 1666,
       "date": "1666",
       "dateVerified": true,
@@ -311,6 +323,7 @@
       ]
     },
     {
+      "id": "image-is-moved-to-the-new-shrine",
       "year": 1709,
       "date": "1709-05-01",
       "dateVerified": true,
@@ -325,6 +338,7 @@
       ]
     },
     {
+      "id": "mexico-city-swears-guadalupe-as-its-patroness",
       "year": 1737,
       "date": "1737-04-27",
       "dateVerified": true,
@@ -338,6 +352,7 @@
       ]
     },
     {
+      "id": "patronage-is-accepted-across-the-territories",
       "year": 1746,
       "date": "1746",
       "dateVerified": true,
@@ -350,6 +365,7 @@
       ]
     },
     {
+      "id": "benedict-xiv-declares-the-guadalupan-patronage",
       "year": 1754,
       "date": "1754-05-25",
       "dateVerified": true,
@@ -362,6 +378,7 @@
       ]
     },
     {
+      "id": "guadalupe-becomes-an-insurgent-emblem",
       "year": 1810,
       "date": "1810",
       "dateVerified": true,
@@ -375,6 +392,7 @@
       ]
     },
     {
+      "id": "canonical-coronation-of-the-image",
       "year": 1895,
       "date": "1895-10-12",
       "dateVerified": true,
@@ -388,6 +406,7 @@
       ]
     },
     {
+      "id": "bomb-explodes-at-the-altar",
       "year": 1921,
       "date": "1921-11-14",
       "dateVerified": true,
@@ -400,6 +419,7 @@
       ]
     },
     {
+      "id": "bishop-in-exile-urges-work-for-juan-diegos",
       "year": 1939,
       "date": "1939-04-12",
       "dateVerified": true,
@@ -411,6 +431,7 @@
       ]
     },
     {
+      "id": "new-basilica-is-opened-and-the-image-transferred",
       "year": 1976,
       "date": "1976-10-12",
       "dateVerified": true,
@@ -423,6 +444,7 @@
       ]
     },
     {
+      "id": "claims-about-the-tilma-and-the-image",
       "year": 1981,
       "date": "1981",
       "dateVerified": true,
@@ -435,6 +457,7 @@
       ]
     },
     {
+      "id": "john-paul-ii-beatifies-juan-diego",
       "year": 1990,
       "date": "1990-05-06",
       "dateVerified": true,
@@ -448,6 +471,7 @@
       ]
     },
     {
+      "id": "codex-escalada-surfaces-authenticity-disputed",
       "year": 1995,
       "date": "1995",
       "dateVerified": false,
@@ -461,6 +485,7 @@
       ]
     },
     {
+      "id": "abbot-schulenburgs-statements-and-resignation",
       "year": 1996,
       "date": "1996",
       "dateVerified": true,
@@ -476,6 +501,7 @@
       "dateNote": "The event is dated to the public controversy and the resignation. El Universal's chronology gives 24 May 1996 for the first and October 1996 for the second. An Associated Press report of December 1999 dates the Ixtus interview itself to 1995; the magazine was not seen."
     },
     {
+      "id": "causes-historical-commission-publishes-findings",
       "year": 1999,
       "date": "1999",
       "dateVerified": true,
@@ -490,6 +516,7 @@
       ]
     },
     {
+      "id": "ecclesia-in-america-welcomes-the-proposal",
       "year": 1999,
       "date": "1999-01-22",
       "dateVerified": true,
@@ -502,6 +529,7 @@
       ]
     },
     {
+      "id": "decree-on-a-miracle-attributed-to-juan-diego",
       "year": 2001,
       "date": "2001-12-20",
       "dateVerified": true,
@@ -514,6 +542,7 @@
       ]
     },
     {
+      "id": "canonization-of-juan-diego-cuauhtlatoatzin",
       "year": 2002,
       "date": "2002-07-31",
       "dateVerified": true,
@@ -529,6 +558,7 @@
       ]
     },
     {
+      "id": "pilgrimage-counts-for-the-12-december-feast",
       "year": 2025,
       "date": "2025-12-12",
       "dateVerified": true,
@@ -543,6 +573,7 @@
   ],
   "figures": [
     {
+      "id": "juan-diego-cuauhtlatoatzin",
       "name": "Juan Diego Cuauhtlatoatzin",
       "role": "The reported visionary of Tepeyac: an indigenous convert (traditional dates 1474–1548) said to have received the apparitions of December 1531. Beatified 1990, canonized 2002. Whether he existed at all is the core of the historicity debate: skeptics note no document names him before 1648; the Vatican biography and the cause's defenders hold his existence proven by tradition, the 1666 testimonies and the disputed Codex Escalada.",
       "dates": "1474?–1548?",
@@ -554,6 +585,7 @@
       ]
     },
     {
+      "id": "juan-de-zumarraga",
       "name": "Juan de Zumárraga",
       "role": "Franciscan first bishop (later archbishop) of Mexico, the prelate to whom the narrative says the tilma was presented in 1531. His surviving papers nowhere mention Juan Diego or the apparitions — the most cited single anchor of the skeptical case; defenders answer that he was bishop-elect in 1531, that much of his archive is lost, and that episcopal silence about an indigenous devotion is unremarkable for the period.",
       "dates": "1468–1548",
@@ -565,6 +597,7 @@
       ]
     },
     {
+      "id": "antonio-valeriano",
       "name": "Antonio Valeriano",
       "role": "Indigenous Nahua scholar of Azcapotzalco, collaborator of Sahagún and long-time judge-governor of México-Tenochtitlan; the most commonly proposed author of the Nican Mopohua (a composition defenders date to c. 1556). The attribution is traditional and debated — 'nobody knows who composed it' is the sober scholarly position.",
       "dates": "c. 1531–1605",
@@ -575,6 +608,7 @@
       ]
     },
     {
+      "id": "luis-laso-de-la-vega",
       "name": "Luis Laso de la Vega",
       "role": "Vicar of the Guadalupe chapel at Tepeyac; published the Nahuatl Huei tlamahuiçoltica (1649) containing the Nican Mopohua. Skeptical scholarship regards him as substantially the author or editor of the account he printed.",
       "dates": "fl. 1649",
@@ -585,6 +619,7 @@
       ]
     },
     {
+      "id": "miguel-sanchez",
       "name": "Miguel Sánchez",
       "role": "Mexico City priest whose Imagen de la Virgen María (1648) is the earliest known printed account of the apparitions, framing Guadalupe within a providential theology of Mexico (the Woman of Revelation 12).",
       "dates": "1594?–1674",
@@ -594,6 +629,7 @@
       ]
     },
     {
+      "id": "alonso-de-montufar",
       "name": "Alonso de Montúfar",
       "role": "Dominican second archbishop of Mexico; favoured the Tepeyac devotion and ordered the 1556 Información into Bustamante's sermon — the record of which is the earliest substantial documentation of the cult.",
       "dates": "1489–1572",
@@ -603,6 +639,7 @@
       ]
     },
     {
+      "id": "francisco-de-bustamante",
       "name": "Francisco de Bustamante",
       "role": "Franciscan provincial who preached against the Tepeyac cult on 8 September 1556, reportedly saying the image was painted by an Indian (named Marcos, according to one witness) — the founding document of the skeptical case, recorded in Montúfar's Información.",
       "dates": "† 1562",
@@ -613,6 +650,7 @@
       ]
     },
     {
+      "id": "edmundo-ogorman",
       "name": "Edmundo O'Gorman",
       "role": "Mexican historian whose Destierro de sombras (1986) reconstructed the 1556 controversy and argued the cult's documented origin lies in the 1550s; his work grounds much of the modern critical historiography, while defenders cite his dating of Valeriano's authorship to c. 1556 in support of an early written account.",
       "dates": "1906–1995",
@@ -623,6 +661,7 @@
       ]
     },
     {
+      "id": "stafford-poole",
       "name": "Stafford Poole",
       "role": "Vincentian priest and historian; his Our Lady of Guadalupe (1995) and ‘History versus Juan Diego’ (2005) argue that no reliable 16th-century evidence connects the Tepeyac cult to the apparition account or to Juan Diego, and that the Codex Escalada is probably a forgery. The most frequently cited scholar of the skeptical side in the sources gathered here — himself a Catholic priest. Born 6 March 1930; died 1 November 2020.",
       "dates": "1930–2020",
@@ -635,6 +674,7 @@
       ]
     },
     {
+      "id": "fidel-gonzalez-fernandez",
       "name": "Fidel González Fernández",
       "role": "Comboni priest and Church historian; president of the historical commission the Congregation for the Causes of Saints charged with examining the evidence for Juan Diego. With the cause’s postulator Eduardo Chávez Sánchez and vice-postulator José Luis Guerrero Rosado he published El encuentro de la Virgen de Guadalupe y Juan Diego (Porrúa, 1999), the defenders’ documentary case; skeptics including Stafford Poole rejected its handling of the sources. The most prominent named scholars on the pro-historicity side.",
       "dates": "1943–",
@@ -645,6 +685,7 @@
       ]
     },
     {
+      "id": "guillermo-schulenburg",
       "name": "Guillermo Schulenburg",
       "role": "Abbot of the Basilica of Guadalupe 1963–1996; publicly doubted Juan Diego's existence ('a symbol, not a reality', Ixtus interview, dated 1995 by the Associated Press) and later joined letters to the Holy See against the canonization; he resigned in 1996 — forced out over the interview by one account, for reasons of age according to the bishops' conference secretary. His case shows the historicity dispute running inside the Church itself.",
       "dates": "1916–2009",
@@ -657,6 +698,7 @@
       ]
     },
     {
+      "id": "xavier-escalada",
       "name": "Xavier Escalada",
       "role": "Jesuit Guadalupan scholar who published the Codex Escalada (1997) as 16th-century documentary proof of Juan Diego and the apparitions; the codex is named after him. Its authenticity is defended by the examinations he commissioned and disputed by skeptical scholars.",
       "dates": "1913–2006",
@@ -749,6 +791,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "nican-ucsd",

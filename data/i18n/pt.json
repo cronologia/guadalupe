@@ -1,7 +1,7 @@
 {
   "_meta": {
     "targetLang": "pt",
-    "coverage": "211/211",
+    "coverage": "213/213",
     "generatedBy": "hand-authored by an LLM (Claude Opus 5) against the string list computed by build.js's localizeData walk — NOT produced by scripts/translate.js and NOT machine-translated by a translation backend; dateNote wave 2026-08-05 (core#73)",
     "note": "Exact-key dictionary: keys are the English source strings verbatim, values the Portuguese rendering. Spanish, Nahuatl and Latin proper nouns and work titles (Tepeyac, Cuauhtlatoatzin, Nican Mopohua, Huei tlamahuiçoltica, Informaciones Jurídicas de 1666, Ecclesia in America) are deliberately left as they are. No native speaker has reviewed these strings yet: humanReviewed is false and stays false until one does.",
     "humanReviewed": false
@@ -217,6 +217,8 @@
     "Mexican daily, centenary report quoting a canon of the basilica; used for the flower arrangement, for the crucifix's present name and place, and for the devotional reading, which it attributes.": "Diário mexicano; notícia de centenário que cita um cônego da basílica; usada para o arranjo de flores, para o nome e o lugar atuais do crucifixo e para a leitura devocional, que atribui.",
     "Contemporaneous agency report, read in a copy on a third-party site; it dates the Ixtus interview to 1995 and quotes it in English.": "Despacho de agência da época, lido em uma cópia num site de terceiros; data a entrevista à Ixtus em 1995 e a cita em inglês.",
     "Primary document (Latin): the decree ordering the 12 December feast entered in the calendars of every country of America.": "Documento primário (latim): o decreto que manda inscrever a festa de 12 de dezembro nos calendários de todos os países da América.",
-    "Primary document (Latin): the text of the decree of 20 December 2001, which names the person healed and the inquiry held.": "Documento primário (latim): o texto do decreto de 20 de dezembro de 2001, que nomeia a pessoa curada e o inquérito realizado."
+    "Primary document (Latin): the text of the decree of 20 December 2001, which names the person healed and the inquiry held.": "Documento primário (latim): o texto do decreto de 20 de dezembro de 2001, que nomeia a pessoa curada e o inquérito realizado.",
+    "c. 1531–1605": "c. 1531–1605",
+    "fl. 1649": "ativo em 1649"
   }
 }
