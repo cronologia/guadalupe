@@ -111,13 +111,14 @@ against accounts giving 24 April), 1709-05-01 (dedication 27 April vs. transfer
 
 ## Open questions
 
-1. **Two tertiary sources are load-bearing.** `wikipedia-schulenburg` carries the
-   1996 *Ixtus* interview and the resignation; `wikipedia-codex-escalada` carries
-   the expert opinions on both sides of the codex. The primary press (New York
-   Times, 8 September 1996; *La Jornada*, 22 January 2002) and the *Ixtus* issue
-   itself were not reachable from the bootstrap session. Replacing these is the
-   highest-value next research task. The *El Universal* piece of 22 January 2002
-   (`eluniversal-2002`) was reachable and now carries part of that weight.
+1. **Two tertiary sources are still in use.** `wikipedia-schulenburg` now carries
+   only the abbot's years in office and the claim that he was forced to resign;
+   the *Ixtus* interview, its 1995 date and its wording rest on the Associated
+   Press (`ap-1999-schulenburg`), and the 1996 dispute and resignation on
+   *El Universal* (`eluniversal-2002`). `wikipedia-codex-escalada` carries the
+   expert opinions on both sides of the codex. The *Ixtus* issue itself, the New
+   York Times of 8 September 1996 and *La Jornada* of 22 January 2002 have not
+   been read; finding them is the highest-value next research task.
 2. **`Non est equidem` (1754) has been read only in translation.** The Spanish
    version certified in Mexico in 1756 (`breve-1754`) confirms the 25 May date
    and the content. It is a brief, not a bull. The Latin was not consulted.
