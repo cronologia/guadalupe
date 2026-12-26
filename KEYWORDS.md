@@ -76,7 +76,7 @@ count a bare "Guadalupe" hit as Mexican without reading the context.
 - Códice Escalada · Codex Escalada · Códice 1548
 - *Destierro de sombras* (O'Gorman, 1986)
 - *El encuentro de la Virgen de Guadalupe y Juan Diego* (Porrúa, 1999)
-- *Non est equidem* (bull of Benedict XIV, 1754 — day not yet verified)
+- *Non est equidem* (brief of Benedict XIV, 25 May 1754)
 - *Ecclesia in America* (1999)
 
 ## Terms known to be traps

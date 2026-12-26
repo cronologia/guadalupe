@@ -57,7 +57,7 @@ datable, and only these are in `events[]`:
 1. **The account** — that a cure or wonder was *reported*, by whom, and when the
    report is first attested. The event is the reporting. `title` names the
    reporter, never the beneficiary: "Bernal Díaz del Castillo reports miracles
-   at the Tepeaquilla chapel", never "N was cured".
+   at the shrine in Tepeaquilla", never "N was cured".
 2. **The recognition act** — a dated Church judgment with a document. Here there
    is exactly one: the Holy See bulletin of 20 December 2001 promulgating a
    decree on a miracle attributed to Bl. Juan Diego's intercession. It judges an
@@ -79,20 +79,20 @@ Consequences that hold and must keep holding:
 - **Cures get no approval-ladder rungs.** The ladder judges the apparitions.
   The 2001 decree did not change it and must not.
 
-## Current state (2026-08-05)
+## Current state (2026-12-26)
 
 Second wave: the chronology widened before and after the apparitions (core#71).
 
 - `data/chronology.json` — 30 events (1521–2025), 6 facts, 12 figures,
-  2 organizations, 6 disambiguation entries, 34 references.
-- `data/i18n/es.json`, `data/i18n/pt.json` — 186/186 translatable strings each,
+  2 organizations, 7 disambiguation entries, 43 references.
+- `data/i18n/es.json`, `data/i18n/pt.json` — 211/211 translatable strings each,
   hand-authored by an LLM, `humanReviewed: false`. No native speaker has read
   them yet.
 - `docs/` — built for `en`, `es`, `pt`.
-- No `meta.threads` taxonomy yet (see below), no `data/archives.json` yet, no
-  `data/places.json` yet.
+- `data/archives.json` — Wayback snapshots, refreshed weekly by CI.
+- No `meta.threads` taxonomy yet (see below), no `data/places.json` yet.
 
-Eight events carry `dateVerified: false` and render with a `?` flag:
+Six events carry `dateVerified: false` and render with a `?` flag:
 
 | date | why it is flagged |
 |---|---|
@@ -101,8 +101,6 @@ Eight events carry `dateVerified: false` and render with a `?` flag:
 | 1531-12-12 | same; 12 December is documented only as the feast fixed in 1754 |
 | 1548-05-30 | day given by Britannica; no contemporary record of Juan Diego's death exists, and the only document claimed to record it (Codex Escalada) is disputed |
 | 1568 | the conventional year for Bernal Díaz's completed manuscript; the text was first printed in 1632 and the interval is not documented here |
-| 1754-05-25 | year verified; the day usually given for the bull *Non est equidem* not checked against the bull's text |
-| 1939 | Poole's dating of the start of the beatification process, not checked against the cause's own documents |
 | 1995 | the parchment's surfacing date — its provenance is part of the dispute |
 
 Three further events are dated to the year or carry a `dateNote` recording a
@@ -113,17 +111,20 @@ against accounts giving 24 April), 1709-05-01 (dedication 27 April vs. transfer
 
 ## Open questions
 
-1. **Two tertiary sources are load-bearing.** `wikipedia-schulenburg` carries the
-   1996 *Ixtus* interview and the resignation; `wikipedia-codex-escalada` carries
-   the expert opinions on both sides of the codex. The primary press (New York
-   Times, 8 September 1996; *La Jornada*, 22 January 2002) and the *Ixtus* issue
-   itself were not reachable from the bootstrap session. Replacing these is the
-   highest-value next research task. The *El Universal* piece of 22 January 2002
-   (`eluniversal-2002`) was reachable and now carries part of that weight.
-2. **`Non est equidem` (1754) has not been read.** The 25 May date and the exact
-   content of the papal act need the bull's text or a critical edition.
+1. **Two tertiary sources are still in use.** `wikipedia-schulenburg` now carries
+   only the abbot's years in office and the claim that he was forced to resign;
+   the *Ixtus* interview, its 1995 date and its wording rest on the Associated
+   Press (`ap-1999-schulenburg`), and the 1996 dispute and resignation on
+   *El Universal* (`eluniversal-2002`). `wikipedia-codex-escalada` carries the
+   expert opinions on both sides of the codex. The *Ixtus* issue itself, the New
+   York Times of 8 September 1996 and *La Jornada* of 22 January 2002 have not
+   been read; finding them is the highest-value next research task.
+2. **`Non est equidem` (1754) has been read only in translation.** The Spanish
+   version certified in Mexico in 1756 (`breve-1754`) confirms the 25 May date
+   and the content. It is a brief, not a bull. The Latin was not consulted.
 3. **The 1556 *Información* has not been read in the original.** O'Gorman's
-   reconstruction is cited; the transcribed testimony would be better.
+   reconstruction and his extracts from the testimony (`ogorman-1986-ap5`) are
+   cited; the full transcription would be better.
 4. **The pro-historicity case is thinner than the skeptical case in this
    dataset** — a real asymmetry to fix, not a verdict. `El encuentro de la Virgen
    de Guadalupe y Juan Diego` (Porrúa, 1999) is cited through press coverage
@@ -156,9 +157,9 @@ against accounts giving 24 April), 1709-05-01 (dedication 27 April vs. transfer
    `facts[]` and in the disambiguation but are not broken out as fourteen events:
    they would need the Sousa/Poole/Lockhart critical edition, which was not
    reachable, and fourteen thin rows would drown the sourced ones. The healing
-   behind the 2001 decree (Juan José Barragán Silva, 1990) is described only in
-   press and devotional accounts; the event records the *decree*, names the press
-   attribution as such, and asserts no cure.
+   behind the 2001 decree (Juan José Barragán Silva, 1990) is named in the decree
+   itself (AAS 94, 2002, pp. 488–489); the event records the *decree* and asserts
+   no cure.
 10. **`memoricamexico.gob.mx` returned 403** to this session, so the official
    Mexican archive page on the insurgent Guadalupan standard could not be used;
    the INEHRM PDF on Hidalgo's route is image-only and not text-extractable. The
