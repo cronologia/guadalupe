@@ -1,7 +1,7 @@
 {
   "_meta": {
     "targetLang": "es",
-    "coverage": "211/211",
+    "coverage": "213/213",
     "generatedBy": "hand-authored by an LLM (Claude Opus 5) against the string list computed by build.js's localizeData walk — NOT produced by scripts/translate.js and NOT machine-translated by a translation backend; dateNote wave 2026-08-05 (core#73)",
     "note": "Exact-key dictionary: keys are the English source strings verbatim, values the Spanish rendering. Spanish, Nahuatl and Latin proper nouns and work titles (Tepeyac, Cuauhtlatoatzin, Nican Mopohua, Huei tlamahuiçoltica, Informaciones Jurídicas de 1666, Ecclesia in America) are deliberately left as they are. No native speaker has reviewed these strings yet: humanReviewed is false and stays false until one does.",
     "humanReviewed": false
@@ -217,6 +217,8 @@
     "Mexican daily, centenary report quoting a canon of the basilica; used for the flower arrangement, for the crucifix's present name and place, and for the devotional reading, which it attributes.": "Diario mexicano; nota de centenario que cita a un canónigo de la basílica; se usa para el arreglo de flores, para el nombre y el lugar actuales del crucifijo y para la lectura devocional, que atribuye.",
     "Contemporaneous agency report, read in a copy on a third-party site; it dates the Ixtus interview to 1995 and quotes it in English.": "Despacho de agencia de la época, leído en una copia de un sitio de terceros; fecha la entrevista de Ixtus en 1995 y la cita en inglés.",
     "Primary document (Latin): the decree ordering the 12 December feast entered in the calendars of every country of America.": "Documento primario (latín): el decreto que manda inscribir la fiesta del 12 de diciembre en los calendarios de todos los países de América.",
-    "Primary document (Latin): the text of the decree of 20 December 2001, which names the person healed and the inquiry held.": "Documento primario (latín): el texto del decreto del 20 de diciembre de 2001, que nombra a la persona curada y la investigación realizada."
+    "Primary document (Latin): the text of the decree of 20 December 2001, which names the person healed and the inquiry held.": "Documento primario (latín): el texto del decreto del 20 de diciembre de 2001, que nombra a la persona curada y la investigación realizada.",
+    "c. 1531–1605": "c. 1531–1605",
+    "fl. 1649": "activo en 1649"
   }
 }
