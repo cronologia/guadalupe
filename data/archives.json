@@ -8,6 +8,12 @@
       "timestamp": "20260810080521",
       "checkedAt": "2026-08-10"
     },
+    "https://biblioteca-antologica.org/es/wp-content/uploads/2020/11/GARC%C3%8DA-ICAZBALCETA-Carta-acerca-del-origen-de-la-imagen-de-N.-S.-de-G.-YA.pdf": {
+      "refId": "garcia-icazbalceta-1883",
+      "archiveUrl": "https://web.archive.org/web/20261226142121/https://biblioteca-antologica.org/es/wp-content/uploads/2020/11/GARC%C3%8DA-ICAZBALCETA-Carta-acerca-del-origen-de-la-imagen-de-N.-S.-de-G.-YA.pdf",
+      "timestamp": "20261226142121",
+      "checkedAt": "2026-12-26"
+    },
     "https://blogs.depaul.edu/dmm/2020/11/03/in-memoriam-rev-stafford-poole-c-m/": {
       "refId": "poole-obit-2020",
       "archiveUrl": "https://web.archive.org/web/20250621090316/https://blogs.depaul.edu/dmm/2020/11/03/in-memoriam-rev-stafford-poole-c-m/",
@@ -110,6 +116,12 @@
       "timestamp": "20260606081650",
       "checkedAt": "2026-08-10"
     },
+    "https://virgendeguadalupe.org.mx/wp-content/uploads/2019/11/DOZAVARIO2019.pdf": {
+      "refId": "basilica-dozavario-2019",
+      "archiveUrl": "https://web.archive.org/web/20261226142144/https://virgendeguadalupe.org.mx/wp-content/uploads/2019/11/DOZAVARIO2019.pdf",
+      "timestamp": "20261226142144",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.aciprensa.com/noticias/108805/virgen-de-guadalupe-muere-jose-aste-tonsmann-investigador-que-descubrio-13-imagenes-en-sus-ojos": {
       "refId": "aciprensa-aste-2024",
       "archiveUrl": "https://web.archive.org/web/20260104181026/https://www.aciprensa.com/noticias/108805/virgen-de-guadalupe-muere-jose-aste-tonsmann-investigador-que-descubrio-13-imagenes-en-sus-ojos",
@@ -169,6 +181,13 @@
       "archiveUrl": "https://web.archive.org/web/20260725182031/https://www.newadvent.org/cathen/07043a.htm",
       "timestamp": "20260725182031",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.pim.unam.mx/catalogos/hyd/HYDIII/HYDIII003.pdf": {
+      "refId": "breve-1754",
+      "archiveUrl": "https://web.archive.org/web/20261226142055/https://pim.historicas.unam.mx/catalogos/hyd/HYDIII/HYDIII003.pdf",
+      "timestamp": "20261226142055",
+      "via": "https://pim.historicas.unam.mx/catalogos/hyd/HYDIII/HYDIII003.pdf",
+      "checkedAt": "2026-12-26"
     },
     "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0185-25232018000200071": {
       "refId": "hurtado-2018",
