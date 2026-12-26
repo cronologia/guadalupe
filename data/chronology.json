@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/guadalupe/",
-    "lastUpdated": "2026-08-06",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparitions are recorded here as REPORTED events: the dataset records who reported what and when, and what the Church ruled and when, citing the ruling document; it never asserts the supernatural claim as fact. The historicity of Juan Diego and of the apparition account is a recorded disagreement in this dataset, not a resolved one — named scholars on both sides are cited. Events before 1531 (the conquest, the first Franciscans, Zumárraga's arrival) are CONTEXT for the setting the account presupposes; they are not offered as corroboration of it. Reported miracles are handled the same way as everything else contested: the datable thing is the ACCOUNT — that a cure or wonder was reported, by whom, and when it was first attested — or the RECOGNITION ACT, a dated Church judgment with a document. No cure is recorded as having happened, aggregate figures and pilgrimage counts are attributed to whoever publishes them, and claims about the image's origin or preservation are attributed to the named researchers who made them. Dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome."
   },
   "approvalLadder": {
@@ -31,9 +31,11 @@
         "when": "1556",
         "who": "Alonso de Montúfar, second archbishop of Mexico",
         "status": "inconclusive",
-        "outcome": "The object of this inquiry was the devotion and the origin of the image, not an apparition claim. Montúfar opened it (the Información de 1556) after the Franciscan provincial Francisco de Bustamante preached against the Tepeyac cult and reportedly said the image had been painted by an Indian. The record mentions neither Juan Diego nor the apparitions; no verdict on the image or the cult is known to have been issued, and the matter subsided. Skeptical scholars following O'Gorman and Poole read 1555–1556 as the real horizon of the devotion; defenders read the same controversy as evidence the cult was already strong twenty-five years after the reported events.",
+        "outcome": "The object of this inquiry was the devotion and the origin of the image, not an apparition claim. Montúfar opened it (the Información de 1556) after the Franciscan provincial Francisco de Bustamante preached against the Tepeyac cult and reportedly said the image had been painted by an Indian; one witness, Alonso Sánchez de Cisneros, reported the name Marcos. The record mentions neither Juan Diego nor the apparitions; no verdict on the image or the cult is known to have been issued. The historian Joaquín García Icazbalceta, writing in 1883 of the original file, reported that the inquiry was suspended and left unfinished, and that nothing was done against Bustamante, who was elected provincial again in 1560. Skeptical scholars following O'Gorman and Poole read 1555–1556 as the real horizon of the devotion; defenders read the same controversy as evidence the cult was already strong twenty-five years after the reported events.",
         "sources": [
           "ogorman-1986",
+          "ogorman-1986-ap5",
+          "garcia-icazbalceta-1883",
           "poole-1995",
           "mendez-acosta-2003"
         ]
@@ -56,7 +58,9 @@
         "status": "adjacent",
         "outcome": "What was granted here was liturgy and honour, not authentication. In 1754 Benedict XIV approved the Guadalupan patronage of New Spain and granted a proper Mass and Office for the feast of 12 December; in 1895 the image was solemnly crowned at Tepeyac by Archbishop Próspero María Alarcón under pontifical authorization from Leo XIII. Both acts regulate how the Church may celebrate a devotion that already existed. Neither examines, and neither decides, whether an apparition occurred in 1531.",
         "sources": [
-          "britannica-guadalupe",
+          "breve-1754",
+          "basilica-dozavario-2019",
+          "catholic-enc-1910",
           "traslosheros-2002"
         ]
       },
@@ -79,7 +83,7 @@
         "label": "Rome — a ruling on the supernatural character of the 1531 apparitions",
         "when": "not on record",
         "status": "not-reached",
-        "noDocument": "No act of the Holy See declaring the apparitions of 1531 supernatural has been located, and the case never entered such a process. The procedure for judging reported apparitions is modern — the norms of 25 February 1978, entirely replaced by the Dicastery for the Doctrine of the Faith's norms of 17 May 2024 — and postdates the reported events by more than four centuries; under the current norms the Church as a rule no longer issues such a declaration at all (art. 23). Searched: every Roman act this chronology records, 1754 to 2002, each of which concerns the cult or the person of Juan Diego rather than the apparitions themselves. That the case did not go here is not a ruling against it.",
+        "noDocument": "No act of the Holy See declaring the apparitions of 1531 supernatural has been located, and the case never entered such a process. The procedure for judging reported apparitions is modern — the norms of 25 February 1978, entirely replaced by the Dicastery for the Doctrine of the Faith's norms of 17 May 2024 — and postdates the reported events by more than four centuries; under the current norms the Church as a rule no longer issues such a declaration at all (no. 23). Searched: every Roman act this chronology records, 1754 to 2002, each of which concerns the cult or the person of Juan Diego rather than the apparitions themselves. That the case did not go here is not a ruling against it.",
         "sources": [
           "ddf-norms-2024"
         ]
@@ -116,12 +120,14 @@
     },
     {
       "label": "Church judgments",
-      "value": "Benedict XIV declared the patronage over New Spain and approved the 12 December feast (1754); the image was canonically crowned (1895); John Paul II beatified Juan Diego (1990), extended the 12 December feast to the whole American continent (1999), and canonized him on 31 July 2002.",
+      "value": "Benedict XIV declared the patronage over New Spain and approved the 12 December feast (1754); the image was canonically crowned (1895); John Paul II beatified Juan Diego (1990); the 12 December feast was extended to the whole American continent by a decree of the Congregation for Divine Worship of 25 March 1999, following the pope's exhortation of that January; and John Paul II canonized Juan Diego on 31 July 2002.",
       "sources": [
-        "britannica-guadalupe",
-        "jp2-hom-2002",
+        "breve-1754",
+        "basilica-dozavario-2019",
+        "jp2-hom-1990",
         "ecclesia-1999",
-        "traslosheros-2002"
+        "ccdds-guadalupe-1999",
+        "jp2-hom-2002"
       ]
     },
     {
@@ -230,9 +236,11 @@
       "dateVerified": true,
       "place": "Mexico City",
       "title": "Bustamante's sermon against the Tepeyac cult; Montúfar's inquiry",
-      "text": "The Franciscan provincial Francisco de Bustamante preached against the growing devotion at Tepeyac — days after Archbishop Alonso de Montúfar had preached in its favour — reportedly saying the image had been painted by an Indian. Montúfar opened a formal inquiry (the Información de 1556, rediscovered and published in the 19th century). This is the earliest substantial documentary reference to the image and cult, and it mentions neither Juan Diego nor the apparitions: skeptical scholars, following Edmundo O'Gorman and Stafford Poole, treat 1555–1556 as the real horizon of the devotion; defenders read the controversy as evidence the cult was already strong 25 years after the reported events.",
+      "text": "The Franciscan provincial Francisco de Bustamante preached against the growing devotion at Tepeyac — days after Archbishop Alonso de Montúfar had preached in its favour — reportedly saying the image had been painted by an Indian. Of the witnesses questioned, one, Alonso Sánchez de Cisneros, reported that Bustamante gave the painter's name: Marcos. Montúfar opened a formal inquiry (the Información de 1556, rediscovered and published in the 19th century). According to Joaquín García Icazbalceta, who described the original file in 1883, it was suspended and left unfinished; nothing was done against Bustamante, who was elected provincial again in 1560. This is the earliest substantial documentary reference to the image and cult, and it mentions neither Juan Diego nor the apparitions: skeptical scholars, following Edmundo O'Gorman and Stafford Poole, treat 1555–1556 as the real horizon of the devotion; defenders read the controversy as evidence the cult was already strong 25 years after the reported events.",
       "sources": [
         "ogorman-1986",
+        "ogorman-1986-ap5",
+        "garcia-icazbalceta-1883",
         "poole-1995",
         "mendez-acosta-2003"
       ]
@@ -243,8 +251,8 @@
       "dateVerified": false,
       "dateNote": "Bernal Díaz completed his manuscript in the 1560s — 1568 is the year conventionally given and the one the Catholic Encyclopedia uses — but the work was first printed in Madrid in 1632, and the text as printed is the text available. Flagged because the interval between composition and printing is not documented here.",
       "place": "Tepeaquilla (Tepeyac), New Spain",
-      "title": "Bernal Díaz del Castillo reports miracles at the Tepeaquilla chapel",
-      "text": "In his Historia verdadera de la conquista de la Nueva España, the conquistador Bernal Díaz del Castillo writes of 'the holy chapel of Our Lady of Guadalupe, which is in Tepeaquilla' and of 'the holy miracles she has done and does every day'. The datable thing here is the REPORT: a named eyewitness of the conquest, writing in the 1560s, attests that miracles were being reported at the shrine. He describes no cure, names no beneficiary, and mentions neither Juan Diego nor any apparition. This dataset records that the claim was made and by whom; it does not record that miracles occurred.",
+      "title": "Bernal Díaz del Castillo reports miracles at the shrine in Tepeaquilla",
+      "text": "In his Historia verdadera de la conquista de la Nueva España, the conquistador Bernal Díaz del Castillo writes of 'the holy house of Our Lady of Guadalupe, which is in Tepeaquilla' and of 'the holy miracles she has done and does every day'. The datable thing here is the REPORT: a named eyewitness of the conquest, writing in the 1560s, attests that miracles were being reported at the shrine. He describes no cure, names no beneficiary, and mentions neither Juan Diego nor any apparition. This dataset records that the claim was made and by whom; it does not record that miracles occurred.",
       "sources": [
         "bernal-1632",
         "catholic-enc-1910"
@@ -255,12 +263,14 @@
       "date": "1622",
       "dateVerified": true,
       "place": "Tepeyac, Mexico City",
-      "title": "The second shrine at Tepeyac is dedicated",
-      "text": "Archbishop Juan Pérez de la Serna consecrated a new sanctuary at Tepeyac, the 'iglesia artesonada', replacing the small early chapel that had served the devotion for roughly ninety years. The building history of the site is one of the few strands of this record documented continuously from the sixteenth century onward, independently of the apparition question.",
+      "title": "The new shrine at Tepeyac is completed",
+      "text": "The new church begun near Montúfar's chapel was completed in 1622. According to the historian Rodrigo Martínez Baracs, citing O'Gorman, the cathedral chapter decided to build it in 1600, the first stone was laid in 1601, and it was dedicated in 1609 but not properly finished; Archbishop Juan Pérez de la Serna, in office from 1613, then promoted the works until their completion. The Archdiocese of Mexico's magazine says that a church known as the 'iglesia artesonada', after its wooden ceiling, stood on the site before the building of 1709.",
       "sources": [
+        "martinez-baracs-2021",
         "catholic-enc-1910",
         "desdelafe-antigua-basilica"
-      ]
+      ],
+      "dateNote": "1622 is the year of completion. The Catholic Encyclopedia says only that 'in 1622 a rich shrine was erected'; Martínez Baracs dates the dedication to 1609 and the completion to 1622."
     },
     {
       "year": 1648,
@@ -335,19 +345,20 @@
       "title": "The patronage is accepted across the territories of New Spain",
       "text": "The patronage sworn by Mexico City in 1737 was accepted by all the territories of New Spain in 1746 — the step that made the subsequent Roman confirmation possible. Benedict XIV approved the patronage and granted the proper Mass and Office in 1754.",
       "sources": [
-        "britannica-guadalupe"
+        "britannica-guadalupe",
+        "breve-1754"
       ]
     },
     {
       "year": 1754,
       "date": "1754-05-25",
-      "dateVerified": false,
-      "dateNote": "The year 1754 is verified (Britannica); the day 25 May, widely given for the bull Non est equidem, is not yet verified here against the bull's text.",
+      "dateVerified": true,
+      "dateNote": "The brief is dated at Saint Mary Major, Rome, 25 May 1754. It was read here in the Spanish translation certified in Mexico in 1756; the Latin original was not consulted.",
       "place": "Rome",
       "title": "Benedict XIV declares the Guadalupan patronage of New Spain",
-      "text": "Pope Benedict XIV declared Our Lady of Guadalupe patroness of New Spain and approved a proper Mass and Office for the feast of 12 December — the first major papal act in the Guadalupe record and the start of the Church-judgment spine this chronology follows.",
+      "text": "By a papal brief, Benedict XIV confirmed the election of Our Lady of Guadalupe as principal patroness and protectress of New Spain and approved a proper Mass and Office for 12 December, to be kept as a double of the first class with octave. The apparition account appears within the petition that the brief reproduces, which says it is drawn from 'the constant tradition'; in granting indulgences, the brief itself speaks of the hill 'where the Most Holy Virgin Mary is said to have appeared'. It is the first major papal act in this chronology.",
       "sources": [
-        "britannica-guadalupe"
+        "breve-1754"
       ]
     },
     {
@@ -371,7 +382,9 @@
       "title": "Canonical coronation of the image",
       "text": "The image was solemnly crowned at Tepeyac by Archbishop Próspero María Alarcón with pontifical authorization granted under Leo XIII, amid nine days of celebrations in which the Mexican hierarchy presented Guadalupe as a foundational symbol of the nation — a reading historian Jorge Traslosheros analyses as the deliberate 'updating' of a national myth.",
       "sources": [
-        "traslosheros-2002"
+        "traslosheros-2002",
+        "basilica-dozavario-2019",
+        "catholic-enc-1910"
       ]
     },
     {
@@ -380,19 +393,19 @@
       "dateVerified": true,
       "place": "Old Basilica of Guadalupe, Mexico City",
       "title": "A bomb explodes at the altar; the image is reported undamaged",
-      "text": "Shortly after 10 a.m. a device concealed in flowers exploded at the altar of the old basilica, wrecking the altar's marble base, toppling candelabra, shattering glass and bending a bronze crucifix. The explosion is documented. That the image and even its protective glass were left intact is what contemporaries reported and what El Universal reported the following day, 15 November 1921; devotional accounts have read the crucifix — kept at the basilica as the 'Cristo del Atentado' — as having shielded it. This dataset records the explosion as an event and the intactness of the image as a report, attributed to those who made it.",
+      "text": "Shortly after 10 a.m. a bomb exploded at the altar of the old basilica — by El Universal's centenary account, minutes after a man had placed a flower arrangement there — wrecking the altar's marble base, toppling candelabra, shattering glass and bending a bronze crucifix. The explosion is documented. That the image and even its protective glass were left intact is what contemporaries reported and what El Universal reported the following day, 15 November 1921; the crucifix is now displayed in the new basilica as the 'Santo Cristo del Atentado', and a canon of the basilica told the paper in 2021 that Christ had 'defended his mother'. This dataset records the explosion as an event and the intactness of the image as a report, attributed to those who made it.",
       "sources": [
-        "eluniversal-1921"
+        "eluniversal-1921",
+        "eluniversal-2021-cristo"
       ]
     },
     {
       "year": 1939,
-      "date": "1939",
-      "dateVerified": false,
-      "dateNote": "Stafford Poole dates the initiation of the beatification process to 1939; not yet verified against the cause's own documents.",
-      "place": "Mexico City / Rome",
-      "title": "Beatification process for Juan Diego initiated",
-      "text": "According to Stafford Poole, the process that would lead to Juan Diego's beatification began in 1939. From the outset the cause was entangled with the historicity question, since the candidate's existence rests on the same contested documentary record as the apparitions.",
+      "date": "1939-04-12",
+      "dateVerified": true,
+      "place": "San Antonio, Texas",
+      "title": "A bishop in exile urges work for Juan Diego's beatification",
+      "text": "From exile in San Antonio, Texas, José de Jesús Manríquez y Zárate, first bishop of Huejutla, wrote a pastoral letter to his priests and people urging them to work for Juan Diego's beatification. The historian Stafford Poole calls it 'the first effective step' in the process that ended in the canonization, and notes that the apparition account and Juan Diego's existence have been the subject of intense controversy.",
       "sources": [
         "poole-2005"
       ]
@@ -453,17 +466,20 @@
       "dateVerified": true,
       "place": "Mexico City",
       "title": "Abbot Schulenburg's statements and resignation",
-      "text": "Guillermo Schulenburg, abbot of the basilica since 1963, was quoted in the Catholic magazine Ixtus saying that Juan Diego was 'a symbol, not a reality' and that his canonization would be recognition of a cult rather than of a person's real existence. The ensuing controversy forced his resignation that year; he and other clergy later wrote to the Holy See urging that the canonization be reconsidered. His statements made the historicity debate a public, intra-Church dispute on the eve of the canonization.",
+      "text": "Guillermo Schulenburg, abbot of the basilica since 1963, was quoted in the magazine Ixtus as saying that Juan Diego 'is a symbol, not a reality' and that the 1990 beatification was 'recognition of a cult', not of 'the physical, real existence of a person'. The remarks became a public controversy in 1996. Accounts of his departure differ: Wikipedia's biography says he was forced to resign over the interview; El Universal's chronology reports that in June the secretary of the Mexican bishops' conference, Ramón Godínez Flores, put it down to age and not to his statements, and that he resigned in October. He and other clergy later wrote to the Holy See questioning Juan Diego's existence. His statements made the historicity debate a public, intra-Church dispute in the years before the canonization.",
       "sources": [
+        "ap-1999-schulenburg",
+        "eluniversal-2002",
         "wikipedia-schulenburg",
         "mendez-acosta-2003"
-      ]
+      ],
+      "dateNote": "The event is dated to the public controversy and the resignation. El Universal's chronology gives 24 May 1996 for the first and October 1996 for the second. An Associated Press report of December 1999 dates the Ixtus interview itself to 1995; the magazine was not seen."
     },
     {
       "year": 1999,
       "date": "1999",
       "dateVerified": true,
-      "dateNote": "The year of publication is verified (El Universal, 22 January 2002); the day sometimes given, 24 August 1999, is not verified here.",
+      "dateNote": "El Universal (22 January 2002) says the findings were made known in the book on 24 August 1999. The day rests on that report alone, so only the year is recorded as the event's date.",
       "place": "Mexico City / Rome",
       "title": "The cause’s historical commission publishes its findings",
       "text": "The historical commission appointed for Juan Diego’s cause — presided by Fidel González Fernández, with postulator Eduardo Chávez Sánchez and vice-postulator José Luis Guerrero Rosado — published El encuentro de la Virgen de Guadalupe y Juan Diego (Porrúa, 1999), a 500-plus-page marshalling of indigenous and Spanish documents presented as establishing Juan Diego’s historical existence. It is the defenders’ principal scholarly statement; skeptics, Stafford Poole foremost, contested its readings of those documents. This chronology records the claim and the objection, and adjudicates neither.",
@@ -478,10 +494,11 @@
       "date": "1999-01-22",
       "dateVerified": true,
       "place": "Mexico City",
-      "title": "Ecclesia in America: the feast extended to the whole continent",
-      "text": "In the post-synodal exhortation Ecclesia in America, signed at the Guadalupe basilica, John Paul II endorsed the celebration of Our Lady of Guadalupe, 'Mother and Evangelizer of America', throughout the continent on 12 December, invoking her as Patroness of all America.",
+      "title": "Ecclesia in America welcomes the proposal of a continental feast",
+      "text": "In the post-synodal exhortation Ecclesia in America, given at Mexico City, John Paul II wrote that he welcomed 'with joy the proposal of the Synod Fathers' that the feast of Our Lady of Guadalupe, 'Mother and Evangelizer of America', be celebrated throughout the continent on 12 December, and recalled the Synod's prayer invoking her as 'Patroness of all America'. The act that ordered the feast entered in the calendars of every country of America is the decree of the Congregation for Divine Worship of 25 March 1999, which presents it as the pope's decision, made known in the exhortation and in his homily at the basilica the following day.",
       "sources": [
-        "ecclesia-1999"
+        "ecclesia-1999",
+        "ccdds-guadalupe-1999"
       ]
     },
     {
@@ -490,9 +507,10 @@
       "dateVerified": true,
       "place": "Rome",
       "title": "The Holy See promulgates a decree on a miracle attributed to Blessed Juan Diego",
-      "text": "The Holy See bulletin of 20 December 2001 lists among the decrees promulgated that day one recognising 'un miracolo, attribuito all'intercessione del Beato Juan Diego Cuauhtlatoatzin' — the act that cleared the way for the canonization seven months later. This is the recognition act, and it is the datable thing: a Church judgment with a document and a date. The healing it concerns is reported in the press as that of Juan José Barragán Silva in Mexico City in May 1990; the bulletin itself names no beneficiary, and this dataset does not assert the cure. A decree of this kind judges a claimed intercession in a canonization cause; it is not a ruling on the apparitions of 1531.",
+      "text": "The Holy See bulletin of 20 December 2001 lists among the decrees promulgated that day one recognising 'un miracolo, attribuito all'intercessione del Beato JUAN DIEGO CUAUTLATOATZIN' (the bulletin's spelling) — the act that cleared the way for the canonization seven months later. This is the recognition act, and it is the datable thing: a Church judgment with a document and a date. The bulletin names no beneficiary; the decree itself, printed in Acta Apostolicae Sedis 94 (2002), pp. 488–489, names Juan José Barragán Silva, who fell from a height on 3 May 1990, and records a diocesan inquiry held in Mexico from 1990 to 1994. This dataset does not assert the cure. A decree of this kind judges a claimed intercession in a canonization cause; it is not a ruling on the apparitions of 1531.",
       "sources": [
-        "vatican-decreti-2001"
+        "vatican-decreti-2001",
+        "aas-94-2002"
       ]
     },
     {
@@ -586,11 +604,12 @@
     },
     {
       "name": "Francisco de Bustamante",
-      "role": "Franciscan provincial who preached against the Tepeyac cult on 8 September 1556, reportedly saying the image was painted by an Indian — the founding document of the skeptical case, recorded in Montúfar's Información.",
+      "role": "Franciscan provincial who preached against the Tepeyac cult on 8 September 1556, reportedly saying the image was painted by an Indian (named Marcos, according to one witness) — the founding document of the skeptical case, recorded in Montúfar's Información.",
       "dates": "† 1562",
       "country": "Spain / Mexico (New Spain)",
       "sources": [
-        "ogorman-1986"
+        "ogorman-1986",
+        "ogorman-1986-ap5"
       ]
     },
     {
@@ -627,10 +646,12 @@
     },
     {
       "name": "Guillermo Schulenburg",
-      "role": "Abbot of the Basilica of Guadalupe 1963–1996; publicly doubted Juan Diego's existence ('a symbol, not a reality', Ixtus interview, 1996) and later joined letters to the Holy See against the canonization; forced to resign in 1996. His case shows the historicity dispute running inside the Church itself.",
+      "role": "Abbot of the Basilica of Guadalupe 1963–1996; publicly doubted Juan Diego's existence ('a symbol, not a reality', Ixtus interview, dated 1995 by the Associated Press) and later joined letters to the Holy See against the canonization; he resigned in 1996 — forced out over the interview by one account, for reasons of age according to the bishops' conference secretary. His case shows the historicity dispute running inside the Church itself.",
       "dates": "1916–2009",
       "country": "Mexico",
       "sources": [
+        "ap-1999-schulenburg",
+        "eluniversal-2002",
         "wikipedia-schulenburg",
         "mendez-acosta-2003"
       ]
@@ -672,7 +693,7 @@
     "items": [
       {
         "title": "Approved for pilgrimage is not the same as approved as an apparition — and that is the Church's rule, not this page's",
-        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and art. 23 makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which art. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder says so in his own words and marks the rung favourable — Lourdes 1862 and La Salette 1851 are quoted verbatim, Fátima 1930 is cited to its pastoral letter. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
+        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and no. 23 makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which no. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder on that apparition's page gives the ruling in the bishop's own words. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
         "sources": [
           "ddf-norms-2024"
         ]
@@ -814,7 +835,7 @@
       "title": "Guillermo Schulenburg",
       "url": "https://en.wikipedia.org/wiki/Guillermo_Schulenburg",
       "publisher": "Wikipedia",
-      "publisherNote": "Tertiary source, used provisionally for the 1996 Ixtus interview and resignation; the primary press coverage (New York Times, 8 September 1996; La Jornada, 22 January 2002) is not reachable from this session and should replace it.",
+      "publisherNote": "Tertiary source, used provisionally for his years as abbot and for the claim that he was forced to resign; the primary press coverage (New York Times, 8 September 1996; La Jornada, 22 January 2002) is not reachable from this session and should replace it.",
       "type": "encyclopedia"
     },
     {
@@ -862,7 +883,7 @@
       "title": "Ecclesia in America, post-synodal apostolic exhortation, 22 January 1999",
       "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html",
       "publisher": "Holy See",
-      "publisherNote": "Primary document endorsing the continental celebration of the 12 December feast.",
+      "publisherNote": "Primary document: its §11 welcomes the Synod Fathers' proposal of a continental celebration on 12 December. The decree that ordered the feast is a separate act of 25 March 1999.",
       "type": "official"
     },
     {
@@ -902,7 +923,7 @@
       "title": "Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena (17 May 2024)",
       "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html",
       "publisher": "Dicastery for the Doctrine of the Faith, Holy See",
-      "publisherNote": "The Church's current procedure for judging reported apparitions, in force since 19 May 2024; its art. 27 entirely replaces the norms of 25 February 1978, and its art. 23 states that as a rule no authority will now declare such phenomena supernatural. Cited here only to date the procedure — it is not applied retroactively to 1531.",
+      "publisherNote": "The Church's current procedure for judging reported apparitions, in force since 19 May 2024; its art. 27 entirely replaces the norms of 25 February 1978, and no. 23 of its general guidelines states that as a rule no authority will now declare such phenomena supernatural. Cited here only to date the procedure — it is not applied retroactively to 1531.",
       "type": "official"
     },
     {
@@ -1000,6 +1021,78 @@
       "publisher": "Desde la Fe, Arquidiócesis de México",
       "publisherNote": "The Archdiocese's magazine reporting the count published by the Mexico City government's Operativo Basílica — the figure is the city government's, and this dataset attributes it there rather than to the shrine or to the Archdiocese.",
       "type": "news"
+    },
+    {
+      "id": "breve-1754",
+      "title": "Breve de su santidad Benedicto XIV declarando patrona de México a María Santísima de Guadalupe (25 de mayo de 1754)",
+      "url": "https://www.pim.unam.mx/catalogos/hyd/HYDIII/HYDIII003.pdf",
+      "publisher": "J. E. Hernández y Dávalos, Colección de documentos para la historia de la Guerra de Independencia de México, III, no. 3 / UNAM",
+      "publisherNote": "Full text of the 1754 papal brief in the Spanish translation certified in Mexico in July 1756, including the petition it answers.",
+      "type": "archive"
+    },
+    {
+      "id": "ogorman-1986-ap5",
+      "title": "Destierro de sombras — apéndice quinto (testimonios de la Información de 1556)",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/222c/222c_04_05_05_ApendiceQuinto.pdf",
+      "publisher": "Edmundo O'Gorman / UNAM, Instituto de Investigaciones Históricas",
+      "publisherNote": "Extracts from the testimony of the 1556 inquiry, grouped by theme, with O'Gorman's commentary; extracts, not the complete file.",
+      "type": "academic"
+    },
+    {
+      "id": "garcia-icazbalceta-1883",
+      "title": "Carta acerca del origen de la imagen de Nuestra Señora de Guadalupe de México (1883)",
+      "url": "https://biblioteca-antologica.org/es/wp-content/uploads/2020/11/GARC%C3%8DA-ICAZBALCETA-Carta-acerca-del-origen-de-la-imagen-de-N.-S.-de-G.-YA.pdf",
+      "publisher": "Joaquín García Icazbalceta / Biblioteca Antológica",
+      "publisherNote": "Letter by a Catholic historian to the archbishop of Mexico, written at the archbishop's request and critical of the apparition tradition; used here for its description of the original file of the 1556 inquiry.",
+      "type": "web"
+    },
+    {
+      "id": "martinez-baracs-2021",
+      "title": "La reaparición historiográfica de Tepeaquilla en la primera mitad del siglo XVII",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/731/731_05_02_reaparicionhistoriografica.pdf",
+      "publisher": "Rodrigo Martínez Baracs, in Devociones religiosas en México y Perú, siglos XVI-XVIII / UNAM, 2021",
+      "publisherNote": "Scholarly chapter on Tepeyac in the early seventeenth century; used for the building dates of 1600–1622, for which it cites O'Gorman.",
+      "type": "academic"
+    },
+    {
+      "id": "basilica-dozavario-2019",
+      "title": "Dozavario 2019 — Año Jubilar Guadalupano-Plancartino",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2019/11/DOZAVARIO2019.pdf",
+      "publisher": "Insigne y Nacional Basílica de Santa María de Guadalupe",
+      "publisherNote": "Devotional booklet of the basilica itself, sympathetic by nature; used only for who crowned the image in 1895 and for the reading of Leo XIII's brief at the ceremony, which it takes from the press of the day.",
+      "type": "official"
+    },
+    {
+      "id": "eluniversal-2021-cristo",
+      "title": "A cien años, celebran al Cristo del Atentado (El Universal, 14 de noviembre de 2021)",
+      "url": "https://www.eluniversal.com.mx/nacion/cien-anos-celebran-al-cristo-del-atentado/",
+      "publisher": "El Universal",
+      "publisherNote": "Mexican daily, centenary report quoting a canon of the basilica; used for the flower arrangement, for the crucifix's present name and place, and for the devotional reading, which it attributes.",
+      "type": "news"
+    },
+    {
+      "id": "ap-1999-schulenburg",
+      "title": "Church spat delays sainthood (Associated Press, The Miami Herald, 6 December 1999)",
+      "url": "https://latinamericanstudies.org/mexico/abbot.htm",
+      "publisher": "John Rice, Associated Press, via latinamericanstudies.org",
+      "publisherNote": "Contemporaneous agency report, read in a copy on a third-party site; it dates the Ixtus interview to 1995 and quotes it in English.",
+      "type": "news"
+    },
+    {
+      "id": "ccdds-guadalupe-1999",
+      "title": "Decretum de festo Beatae Mariae Virginis de Guadalupe in tota America (Prot. 803/99/L, 25 March 1999)",
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20000628_guadalupe_lt.html",
+      "publisher": "Congregation for Divine Worship and the Discipline of the Sacraments, Holy See",
+      "publisherNote": "Primary document (Latin): the decree ordering the 12 December feast entered in the calendars of every country of America.",
+      "type": "official"
+    },
+    {
+      "id": "aas-94-2002",
+      "title": "Decretum super miraculo, canonizationis Beati Ioannis Didaci Cuauhtlatoatzin (Acta Apostolicae Sedis 94, 2002, pp. 488–489)",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-94-2002-ocr.pdf",
+      "publisher": "Congregation for the Causes of Saints / Acta Apostolicae Sedis",
+      "publisherNote": "Primary document (Latin): the text of the decree of 20 December 2001, which names the person healed and the inquiry held.",
+      "type": "official"
     }
   ]
 }
