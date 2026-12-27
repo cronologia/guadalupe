@@ -1,4 +1,4 @@
-# AGENTS.md (template — adapt per project)
+# AGENTS.md
 
 Operating guide for AI coding agents (and humans) working in this repository.
 Read this and `context.md` before making changes. The shared method lives in
@@ -7,7 +7,9 @@ dossier-research); the architecture rationale in `cronologia/fsp` → `docs/adrs
 
 ## What this project is
 
-A compiled static website documenting the chronology of **<SUBJECT>**.
+A compiled static website documenting the chronology of **Our Lady of
+Guadalupe**: the setting before 1531, the apparitions reported at Tepeyac, the
+documents, the dispute over their history, and the acts of the Church.
 A single JSON file is the source of truth; a zero-dependency Node script
 compiles it into static HTML served by GitHub Pages.
 
@@ -269,9 +271,27 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 
 ## Data quality & sourcing rules
 
-<Adapt the subject-specific rules here: the project's disambiguations, its
-contested terrain, its primary sources. Keep the five core rules from the
-sourcing-rules skill verbatim in spirit.>
+The five rules of the `sourcing-rules` skill apply. On top of them, for this subject
+(the background is in `context.md`):
+
+1. **The disagreement is the object of the record.** Neither the supernatural claim
+   nor its negation is asserted in the site's own voice. Every contested
+   characterisation carries the name of the person or body that makes it.
+2. **The events of 1531 are reported events.** Say who reported what and when: the
+   printed accounts are of 1648 and 1649, the testimonies of 1666. The silence of
+   the earlier documents is recorded, not explained away in either direction.
+3. **The setting is context, never corroboration.** The entries on New Spain before
+   1531 say in their own text that they are not evidence for or against the account.
+4. **A miracle is a claim, not an event.** Date the account (who reported it, when)
+   or the act of recognition (a Church document), never the cure. A claimed cure
+   with neither a named reporter nor a Church act is left out. Cures get no rung on
+   the approval ladder.
+5. **Church acts are cited by document and kept to what they judge.** A patronage, a
+   coronation or the 2002 canonization is not a historical verdict on 1531.
+6. **Counts belong to whoever counts.** Pilgrimage figures from different bodies are
+   attributed, not reconciled.
+7. **Keep apart** (`disambiguation`): Tepeyac / Extremadura; *Nican Mopohua* /
+   *Huei tlamahuiçoltica*; Julian / Gregorian dates.
 
 **If this project derives a searchable corpus** from PDFs, captions or scans,
 it ships a test beside the corpus asserting its SHAPE — nothing ending
